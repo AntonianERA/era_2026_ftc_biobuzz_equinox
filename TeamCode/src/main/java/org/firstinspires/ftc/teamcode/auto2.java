@@ -75,20 +75,9 @@ public class auto2 extends LinearOpMode {
         waitForStart();
         con.recalibrateIMU();
         con.resetPosAndIMU();
-        forward(23-7,false);
-        //strafe(9,true);
-        //to replace strafe
-        turn(90,false);
-        forward(9,true);
-        //turn(90,false);
-        //turn(90,true);
-        //strafe(3,true);
-        forward(3,true);
+        forward(95,false);
         turn(90,true);
-        forward(87,false);
-        //strafe(45,false);
-        turn(90,false);
-        forward(45,false);
+        forward(0.5,true);
 
 
     }
@@ -103,11 +92,11 @@ public class auto2 extends LinearOpMode {
             tar=pastX-dist;
             while (tar<con.getPosY(DistanceUnit.INCH)){
                 con.update();
-                front_right.setPower(-.7);
-                back_right.setPower(-.7);
-                front_left.setPower(-.7);
-                back_left.setPower(-.7);
-                if(con.getHeading(AngleUnit.DEGREES)>10);{
+                front_right.setPower(-.9);
+                back_right.setPower(-.9);
+                front_left.setPower(-.9);
+                back_left.setPower(-.9);
+                /*if(con.getHeading(AngleUnit.DEGREES)>10);{
                     while (con.getHeading(AngleUnit.DEGREES)>10) {
 
                         front_right.setPower(-.7);
@@ -125,7 +114,7 @@ public class auto2 extends LinearOpMode {
                         }
                     }
 
-                }
+                }*/
 
             }
 
@@ -140,7 +129,7 @@ public class auto2 extends LinearOpMode {
                 back_right.setPower(.35);
                 front_left.setPower(.35);
                 back_left.setPower(.35);
-                if(con.getHeading(AngleUnit.DEGREES)>10);{
+               /* if(con.getHeading(AngleUnit.DEGREES)>10);{
                     while (con.getHeading(AngleUnit.DEGREES)>10) {
 
                         front_right.setPower(.35);
@@ -155,9 +144,9 @@ public class auto2 extends LinearOpMode {
                         back_right.setPower(-.35);
                         front_left.setPower(.35);
                         back_left.setPower(.35);
-                    }
-                }
-                }
+                    }*/
+                //}
+               // }
                 telemetry.update();
 
 

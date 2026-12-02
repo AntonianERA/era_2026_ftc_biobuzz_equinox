@@ -72,13 +72,13 @@ public class Driving extends LinearOpMode {
 
             //Max: 312 RPM
             if (gamepad1.left_trigger_pressed){
-                intakePower = 1;
+                intake.setPower(1);
             }
             else if (gamepad1.left_bumper){
-                intakePower= -1;
+                intake.setPower(-1);
             }
             else{
-                intakePower = 0;
+                intake.setPower(0);
             }
 
             if (outtakeBoost){
@@ -156,6 +156,8 @@ public class Driving extends LinearOpMode {
             frontRightDrive.setPower(frontRightPower);
             backLeftDrive.setPower(backLeftPower);
             backRightDrive.setPower(backRightPower);
+            outtake.setVelocity(TPS);
+
 
             //Loading Servo
             if(powerOut){
