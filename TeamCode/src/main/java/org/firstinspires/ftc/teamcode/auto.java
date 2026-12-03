@@ -76,10 +76,14 @@ public class auto extends LinearOpMode {
         telemetry.addData("version: ",1.0);
         waitForStart();
         con.resetPosAndIMU();
+
+
         forward(23-7,false);
         //strafe(9,true);
         //to replace strafe
         turn(90,false);
+
+
         forward(9,true);
         //turn(90,false);
         shoot(28 *3000 /60,20);
