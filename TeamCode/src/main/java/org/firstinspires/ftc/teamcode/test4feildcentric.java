@@ -12,7 +12,7 @@ import com.qualcomm.robotcore.util.ElapsedTime;
 import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.CurrentUnit;
 
-@TeleOp(name="Driving", group="Linear OpMode")
+@TeleOp(name="feild", group="Linear OpMode")
 //@Disabled
 public class test4feildcentric extends LinearOpMode {
 

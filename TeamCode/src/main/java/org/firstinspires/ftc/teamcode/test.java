@@ -41,7 +41,7 @@ import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
 
 
-@TeleOp(name="test")
+@TeleOp(name="feild", group="Linear OpMode")
 public class test extends LinearOpMode {
 
     // Declare OpMode members for each of the 4 motors.
