@@ -27,7 +27,7 @@ public class Driving extends LinearOpMode {
     private DcMotorEx outtake = null;
     CRServo outServo;
     double TPS = 0;
-    double RPM_ADJUST = 2500;
+    double RPM_ADJUST = 2700;
     boolean outtakePower = false;
 
     double intakePower = 0;
@@ -176,6 +176,7 @@ public class Driving extends LinearOpMode {
             telemetry.addData("Front left/Right", "%4.2f, %4.2f", frontLeftPower, frontRightPower);
             telemetry.addData("Back  left/Right", "%4.2f, %4.2f", backLeftPower, backRightPower);
             telemetry.addData("Outtake RPM", (outtake.getVelocity() / 28) * 60);
+            telemetry.addData("Intended RPM ", RPM_ADJUST);
             telemetry.addData("Outtake Current (mA)", outtake.getCurrent(CurrentUnit.MILLIAMPS));
             telemetry.addData("Outtake Voltage", outtake.getPower());
 

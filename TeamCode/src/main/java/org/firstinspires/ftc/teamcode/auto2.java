@@ -77,7 +77,7 @@ public class auto2 extends LinearOpMode {
         con.resetPosAndIMU();
         forward(95,false);
         turn(90,true);
-        forward(0.5,true);
+        forward(0.1,true);
 
 
 
