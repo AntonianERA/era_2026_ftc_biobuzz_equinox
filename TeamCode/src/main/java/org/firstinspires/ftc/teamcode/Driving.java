@@ -69,6 +69,7 @@ public class Driving extends LinearOpMode {
             boolean outtakeSlow = gamepad2.rightBumperWasPressed();
             boolean outtakeOn = gamepad2.xWasPressed();
             boolean powerOut = gamepad2.b;
+            boolean powerReverse = gamepad2.a;
 
             //Max: 312 RPM
             if (gamepad1.left_trigger_pressed){
@@ -162,6 +163,9 @@ public class Driving extends LinearOpMode {
             //Loading Servo
             if(powerOut){
                 outServo.setPower(-0.3);
+            }
+            else if(powerReverse){
+                outServo.setPower(0.3);
             }
             else{
                 outServo.setPower(0);
